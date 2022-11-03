@@ -1,0 +1,20 @@
+Every robot should have a unique `cameras.json` file to describe where the cameras are on the robot. The formatting is listed below
+
+``` json
+{
+    "cameras" : [
+        
+        {
+            "name": "USB Webcam", -> Can be anything, used for logging
+            "type": "Small_USB_Camera", -> Must match a camera type in the directory `camera_params/`
+            "port": 2, -> Port recognized by OpenCV, use the `tools/camera_port_scanner.py` script to get IDs
+            "robot_pose": [
+                [1, 0, 0, 0.5],
+                [0, -1, 0, 0],
+                [0, 0, -1, 0],
+                [0, 0, 0, 1]
+            ]
+        }
+    ]
+}
+```
