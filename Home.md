@@ -1,6 +1,6 @@
 Welcome to the TagTracker wiki! Here you'll find information on the installation and configuration of the repo.
 
-This repo is intended to be used for FRC teams with coprocessors aboard their robot such as a Raspberry Pi or an Nvidia Jetson Nano. It links one or more cameras tracking AprilTag targets and estimates the pose of the robot based on the images.
+This project links one or more cameras to track AprilTag targets and estimate the pose of the robot. It is intended for FIRST Robotics Competition teams with a coprocessor aboard their robot such as a Raspberry Pi or an Nvidia Jetson Nano.
 
 ## Info
 * [What are AprilTags?](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/What-are-AprilTags%3F)
