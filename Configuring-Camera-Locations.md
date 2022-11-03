@@ -8,8 +8,9 @@ Every robot should have a unique `cameras.json` file to describe where the camer
             "name": "USB Webcam", -> Can be anything, used for logging
             "type": "Small_USB_Camera", -> Must match a camera type in the directory `camera_params/`
             "port": 2, -> Port recognized by OpenCV, use the `tools/camera_port_scanner.py` script to get IDs
-            "robot_pose": [
-                [1, 0, 0, 0.5],
+            "robot_pose": [ -> Transform matrix to describe camera location relative to robot origin in meters. <br>
+Only edit the values listed as 0's
+                [1, 0, 0, 0],
                 [0, -1, 0, 0],
                 [0, 0, -1, 0],
                 [0, 0, 0, 1]
