@@ -1,3 +1,5 @@
 Welcome to the TagTracker wiki! Here you'll find information on the installation and configuration of the repo.
 
-### What are AprilTags?
+## Info
+[What are AprilTags?](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/What-are-AprilTags%3F)
+
