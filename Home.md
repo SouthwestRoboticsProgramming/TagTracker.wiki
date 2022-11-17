@@ -10,6 +10,7 @@ This project links one or more cameras to track AprilTag targets and estimate th
 * [Making a Custom Environment](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/Make-a-Custom-Environment)
 * [Configuring Camera Locations](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/Configuring-Camera-Locations) ⭐ Recommended
 * [NetworkTables Communications](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/NetworkTables-Communications) ⭐ Recommended
+* [Running the Project](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/Running-the-Project) ⭐ Recommended
 
 
 🚧 **[Coming Soon!](https://github.com/SouthwestRoboticsProgramming/TagTracker/wiki/Coming-Soon)** 🚧 
