@@ -4,6 +4,8 @@ The steps for installation use Anaconda for a virtual environment. Other python 
 On Linux, run the command `git clone https://github.com/SouthwestRoboticsProgramming/TagTracker.git` <br>
 On Windows, clone the repository using GitHub Desktop or by downloading the zipped folder.
 
+2. **Install cmake** using `sudo apt install cmake` on linux. It can be downloaded for Windows [here](https://cmake.org/download/).
+
 2. **Install Anaconda** using the steps listed on [docs.anaconda.com](https://docs.anaconda.com/anaconda/install/index.html).
 
 3. **Create an Anaconda virtual environment**, this lets us have a specific version of python set up for AprilTag processing. <br>
