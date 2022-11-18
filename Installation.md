@@ -1,5 +1,7 @@
 The steps for installation use Anaconda for a virtual environment. Other python virtual environments but Anaconda has worked well for 2129 Ultraviolet. Make sure you are using python 3.8 as this is compatible with all of the dependencies.
 
+**NOTE:** Issues may occur when attempting to install python dependencies on Windows. This is caused by an issue in the [apriltags](https://pypi.org/project/apriltags/) library, not this project.
+
 1. **Clone repository** <br>
 On Linux, run the command `git clone https://github.com/SouthwestRoboticsProgramming/TagTracker.git` <br>
 On Windows, clone the repository using GitHub Desktop or by downloading the zipped folder.
