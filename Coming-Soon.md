@@ -5,3 +5,4 @@ Here are some things that will be coming soon:
 * Camera streaming to driver station
 * Improved performance
 * Blur detection
+* WPILib `environment.json`
