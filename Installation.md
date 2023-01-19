@@ -21,4 +21,4 @@ In either the Linux shell or the Anaconda Command Prompt, run the command `conda
 Using the Linux shell or the Anaconda Command Prompt, navigate to the cloned repository. Once in the directory `TagTracker/`, run the command `pip install -r requirements.txt`.
 
 5. **If Required Install Systemd Service** <br>
-If you require it, you can use the provided default systemd service provided at `apriltag_detector.service`. To Install it move the file to `/etc/systemd/system/apriltag_detector.service`. An explanation of the functionality provided by systemd can be found here https://en.wikipedia.org/wiki/Systemd
+If you require it, you can use the provided default systemd service provided at `apriltag_detector.service`. To Install it replace %s with the location of the main script, and %p with the base path of the TagTracker project (use the absolute path starting with `/`. Afterwards move the file to `/etc/systemd/system/apriltag_detector.service`. The project will now start on boot. Further explanation of the functionality provided by systemd can be found here https://en.wikipedia.org/wiki/Systemd
