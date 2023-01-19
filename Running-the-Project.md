@@ -5,6 +5,6 @@ The TagTracker project runs a GUI by default using OpenCV. To view this GUI on a
 
 #### Automatically starting the process
 To have TagTracker start at when the robot is turned on, you have a couple of options.
-1. `systemd` service to run it automatically on boot
+1. Use the provided `systemd` service to run it automatically on boot. (Instructions in the install guide). 
 2. Ultraviolet's [TaskManager](https://github.com/SouthwestRoboticsProgramming/2023_Season_Projects/tree/main/TaskManager)
 More instructions on getting this set up should be coming soon.
