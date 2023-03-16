@@ -18,3 +18,13 @@ Only edit the values listed as 0's
     ]
 }
 ```
+
+
+
+``` json
+ # Camera placed facing forward, half a meter to the left of center, 3/4 meters up, .1 meters forward
+    [1, 0, 0 -0.5],
+    [0, 1, 0, 0.1],
+    [0, 0, 1, 0.75],
+    [0, 0, 0, 1]
+```
